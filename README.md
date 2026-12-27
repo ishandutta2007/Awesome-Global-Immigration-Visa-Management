@@ -131,13 +131,18 @@ The global immigration and visa management software market is estimated at **$2.
 
 ## ⭐ Star History
 
-<a href="https://star-history.com/#ishandutta2007/Awesome-Global-Immigration-Visa-Management&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Immigration-Visa-Management&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Immigration-Visa-Management&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Immigration-Visa-Management&type=Date" />
- </picture>
-</a>
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Immigration-Visa-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Immigration-Visa-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global Immigration & Visa Management**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your Global Mobility, People Ops, or developer community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and updates
 
 ---
 
