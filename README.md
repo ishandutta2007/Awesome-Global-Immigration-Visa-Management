@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Global-Immigration-Visa-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Immigration-Visa-Management?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Immigration-Visa-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Immigration-Visa-Management?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Global-Immigration-Visa-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Global-Immigration-Visa-Management?style=flat-square" alt="GitHub forks"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -60,60 +60,60 @@ The global immigration and visa management software market is estimated at **$2.
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Click any star badge to view its stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view its stargazers.*
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source relational spreadsheet database used by People Ops and Global Mobility teams to build multi-country visa trackers, passport expiry alerts, and Schengen 90/180-day calculators.
 
-- **[Odoo Community Edition (HR & Documents)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (HR & Documents)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite supporting employee visa/work-permit tracking, expiration alerts, document workspaces, and relocation expense approvals.
 
-- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Collaborative open-source knowledge base used to publish searchable country relocation guides, embassy interview playbooks, and visa eligibility FAQs.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source data platform and headless CMS ideal for building custom global mobility portals, applicant document workflows, and compliance audit logs.
 
-- **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+- **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   Self-hosted content collaboration platform providing encrypted document vaults, secure external sharing for immigration counsel, and retention policies for visa packets.
 
-- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
   Open-source low-code internal tool builder enabling teams to construct custom Employee Visa Portals and Global Mobility Case Dashboards over PostgreSQL.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with OCR, custom fields, and tagging ideal for organizing passports, birth/marriage certificates, diplomas, and apostilled visa packets.
 
-- **[Twenty CRM](https://github.com/twentyhq/twenty)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
+- **[Twenty CRM](https://github.com/twentyhq/twenty)** [![GitHub_Stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
   Modern open-source CRM platform ideal for tracking international relocation cases, dependent family members, legal counsel contacts, and visa milestone timelines.
 
-- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Self-hosted open-source fillable PDF and e-signature platform enabling HR teams and applicants to complete and sign visa sponsorship letters, affidavits, and intake forms.
 
-- **[Documenso](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Leading open-source DocuSign alternative for executing employer visa support letters, relocation agreements, and immigration representation forms.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Open-source survey and intake form platform useful for collecting employee relocation preferences, dependent details, and visa eligibility pre-screening questionnaires.
 
-- **[Zammad](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   Open-source helpdesk and case management system widely adaptable as an internal Global Mobility ticketing portal to track visa cases, SLAs, and employee inquiries.
 
-- **[SuiteCRM](https://github.com/salesagility/SuiteCRM)** [![GitHub stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
+- **[SuiteCRM](https://github.com/salesagility/SuiteCRM)** [![GitHub_Stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
   Open-source CRM platform frequently customized by immigration consultancies and mobility teams to manage applicant pipelines, case stages, embassy appointments, and document checklists.
 
-- **[Frappe HR (HRMS)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (HRMS)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Full-featured open-source HR suite supporting employee passport/visa number records, work permit issue and expiry dates, travel requests, and automated renewal reminders.
 
-- **[CourtListener (Free Law Project)](https://github.com/freelawproject/courtlistener)** [![GitHub stars](https://img.shields.io/github/stars/freelawproject/courtlistener?style=social&color=white)](https://github.com/freelawproject/courtlistener/stargazers)  
+- **[CourtListener (Free Law Project)](https://github.com/freelawproject/courtlistener)** [![GitHub_Stars](https://img.shields.io/github/stars/freelawproject/courtlistener?style=social&color=white)](https://github.com/freelawproject/courtlistener/stargazers)  
   Open-source legal research and case-law platform supporting immigration attorneys and researchers tracking federal court rulings and precedent.
 
-- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   Premier open-source expert system for guided legal and immigration interviews, dynamically assembling USCIS/consular petition forms, cover letters, and client questionnaires.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HRIS featuring an Immigration module inside Personnel Information Management (PIM) to log passports, visas, eligibility statuses, and expiration dates.
 
-- **[Horilla HR](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Free, open-source Python/Django HR platform customizable for tracking international employee onboarding checklists, work authorization documents, and permit deadlines.
 
 ---
@@ -122,7 +122,7 @@ The global immigration and visa management software market is estimated at **$2.
 
 1. Fork this repository.
 2. Add your entry to the appropriate section (alphabetical or by company size/stars).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source (with pricing/free-tier or GitHub star badge).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source (with pricing/free-tier or GitHub Stars_Badge).
 4. Submit a PR with a short explanation.
 
 ⭐ Star the repo if you find it useful!
