@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Immigration & Visa Support](https://deel.com)**  
-
-  End-to-end global immigration and visa sponsorship platform automating work permits, visa eligibility checks, document collection, and compliance tracking across 40+ countries.
-
-
-
-- **[Envoy Global](https://envoyglobal.com)**  
-
-  Enterprise immigration management platform combining automated case tracking, compliance dashboards, and a network of affiliated immigration attorneys for global workforce mobility.
-
-
-
-- **[Boundless](https://boundless.com)**  
-
-  Technology-driven immigration platform simplifying family-based and employment-based US visa applications, green card filings, and government form preparation.
-
-
-
-- **[Localyze](https://localyze.com)**  
-
-  All-in-one global mobility and relocation platform managing employee work visas, residence permits, relocation logistics, and renewal reminders across Europe and worldwide.
-
-
-
-- **[Jobbatical](https://jobbatical.com)**  
-
-  Tech-enabled immigration and relocation platform automating work permit applications, government appointments, and cross-border employee onboarding across global hubs.
-
-
-
-- **[Fragomen (Nomadic & Immigration Tech)](https://fragomen.com)**  
-
-  Global immigration services leader offering enterprise mobility portals, business travel compliance assessments, and worldwide visa/work-permit case management.
-
-
-
-- **[Alma](https://tryalma.com)**  
-
-  Modern, AI-assisted US business immigration platform specializing in fast, transparent O-1A, H-1B, L-1, and EB-2 NIW visa processing for startups and technologists.
-
-
-
-- **[Ellis](https://ellis.com)**  
-
-  Immigration management platform built for high-growth companies and universities to streamline international talent visas, petition tracking, and compliance alerts.
-
-
-
-- **[Remote (Global Visa & Relocation Support)](https://remote.com)**  
-
-  International employment and mobility platform assisting distributed companies with work visa sponsorship, relocation compliance, and local employment onboarding.
-
-
-
-- **[Velocity Global (Pebl)](https://velocityglobal.com)**  
-
-  Global workforce expansion provider offering immigration support, work permit sponsorship via Employer of Record (EOR), and cross-border mobility guidance in 185+ countries.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Deel Immigration & Visa Support](https://deel.com)** | End-to-end global immigration and visa sponsorship platform automating work permits, visa eligibility checks, document collection, and compliance tracking across 40+ countries. | EOR platform starts at **$599/employee/month** (Contractor Management at **$49/month**); Immigration Management (IM) & visa fees are quoted per country/visa type. | No free software trial; offers a **free visa eligibility assessment** (48-hour turnaround with estimated cost breakdown). |
+| **[Envoy Global](https://envoyglobal.com)** | Enterprise immigration management platform combining automated case tracking, compliance dashboards, and a network of affiliated immigration attorneys for global workforce mobility. | Custom flat-fee corporate proposals (no public flat-rate subscription list). | No self-serve free trial; **free consultation / custom demo** via sales. |
+| **[Boundless](https://boundless.com)** | Technology-driven immigration platform simplifying family-based and employment-based US visa applications, green card filings, and government form preparation. | Essential (Guided) starts at **$944** (or ~$106/mo payment plan); Premium (Lawyer-Guided) starts at **$1,626** (excl. USCIS fees). | No software free trial; offers a **free initial eligibility quiz/assessment** and a money-back guarantee on covered denials. |
+| **[Localyze](https://localyze.com)** | All-in-one global mobility and relocation platform managing employee work visas, residence permits, relocation logistics, and renewal reminders across Europe and worldwide. | Software subscription starts around **€49/user/month** (Starter/Business/Enterprise), plus per-case service fees. | No self-serve free trial or free tier; **free personalized demo & consultation** available. |
+| **[Jobbatical](https://jobbatical.com)** | Tech-enabled immigration and relocation platform automating work permit applications, government appointments, and cross-border employee onboarding across global hubs. | Per-case custom pricing, Pay-As-You-Go (PAYG), or *FlexyPockets* preloaded relocation credits (excl. government fees). | No software free trial; provides **free online visa calculators, document checklists, and eligibility checkers** plus a free demo. |
+| **[Fragomen (Nomadic & Immigration Tech)](https://fragomen.com)** | Global immigration services leader offering enterprise mobility portals, business travel compliance assessments, and worldwide visa/work-permit case management. | Custom enterprise per-transaction/order pricing (no public flat-rate tier). | No public free trial; **free product demonstration / consultation** via sales. |
+| **[Alma](https://tryalma.com)** | Modern, AI-assisted US business immigration platform specializing in fast, transparent O-1A, H-1B, L-1, and EB-2 NIW visa processing for startups and technologists. | Flat-fee legal tiers: H-1B lottery registration **$1,000**; TN **$2,500–$3,500**; H-1B petition **$4,000+**; O-1/L-1 **$8,000+** (excl. USCIS fees). | No software free trial; offers a **free initial immigration consultation** to evaluate visa options. |
+| **[Ellis](https://ellis.com)** | Immigration management platform built for high-growth companies and universities to streamline international talent visas, petition tracking, and compliance alerts. | Company subscription starts at **$2,000/month** (unlimited standard tech worker filings); one-off petitions **$2,500–$5,000+** (excl. USCIS fees). | No public free trial; **free demo or consultation call** available. |
+| **[Remote (Global Visa & Relocation Support)](https://remote.com)** | International employment and mobility platform assisting distributed companies with work visa sponsorship, relocation compliance, and local employment onboarding. | EOR starts at **$599/employee/month** (annual; $699 monthly); Global Payroll & Contractor Management start at **$29/month**; visa/relocation fees quoted per case. | No free trial for EOR/Payroll; **free demo** available (introductory HRIS/contractor tools have $0 base platform fee on select tiers). |
+| **[Velocity Global (Pebl)](https://velocityglobal.com)** | Global workforce expansion provider offering immigration support, work permit sponsorship via Employer of Record (EOR), and cross-border mobility guidance in 185+ countries. | Core EOR starts at **$399/employee/month**; immigration and work permit services are custom add-ons per country. | No free trial; **free custom demo and itemized quote** via sales. |
 
 
 
